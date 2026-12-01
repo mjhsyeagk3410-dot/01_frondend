@@ -1,7 +1,5 @@
 header {
   display: flex;
-  justify-content: center;
-  align-items: center;
   border-bottom: 1px solid;
 }
 
@@ -13,13 +11,11 @@ header {
   width: min(100%, 500px);
   font-family: "Malgun Gothic";
   line-height: 1.5;
-  text-align: center;
+  text-align: left;
 }
 
 nav ul {
   display: flex;
-  justify-content: center;
-  align-items: center;
   border-bottom: 1px solid;
 }
 
@@ -28,7 +24,6 @@ nav ul {
   font-family: "Malgun Gothic";
   line-height: 1;
   margin: 10px auto;
-  text-align: center;
   border: 1px solid #86434b;
   border-radius: 5px;
   box-shadow: 1px 1px 1px #94535c;
@@ -54,26 +49,11 @@ body {
   border: 3px solid #86434b;
   border-radius: 10px;
   box-shadow: 4px 2px 3px #94535c;
-  text-align: center;
   background-color: #bcb2b2;
 }
 
 .interest-body {
   width: min(100%, 500px);
   margin: 10px auto;
-  text-align: left;
   color: #2c3e50;
-}
-
-nav a {
-  color: #5c1d24;
-}
-
-nav > ul > li {
-  display: inline-block;
-  margin-right: 10px;
-}
-
-nav a:hover {
-  text-decoration: underline;
 }
