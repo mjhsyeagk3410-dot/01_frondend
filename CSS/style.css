@@ -1,0 +1,35 @@
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid;
+}
+
+/* body {
+    background:#EED98B;
+    #008491
+    #BDC8D2
+    #2E6899
+    #FFA897
+} */
+body {
+  background: #bdc8d2;
+  font-family: "Malgun Gothic";
+  color: #2c3e50;
+  line-height: 1.5;
+}
+
+nav a {
+  color: #5c1d24;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
