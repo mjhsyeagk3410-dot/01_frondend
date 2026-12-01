@@ -5,6 +5,10 @@ header {
   border-bottom: 1px solid;
 }
 
+/* .info:hover {
+  text-decoration: underline;
+} */
+
 .profile-head {
   width: min(100%, 500px);
   font-family: "Malgun Gothic";
@@ -63,6 +67,11 @@ body {
 
 nav a {
   color: #5c1d24;
+}
+
+nav > ul > li {
+  display: inline-block;
+  margin-right: 10px;
 }
 
 nav a:hover {
